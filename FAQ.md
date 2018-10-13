@@ -35,5 +35,5 @@ for more info.
 #### Q. Can I get my spool published on the npm @fabrix namespace?
 
 Yes! Fabrix is a community project and keeping spools in a recognizable namespace is
-great for everyone.  Reach out to a [https://github.com/orgs/fabrix-app/teams/maintainers](maintainer) to get your spool listed.
+great for everyone.  Reach out to a [maintainer](https://github.com/orgs/fabrix-app/teams/maintainers) to get your spool listed.
 We set up spools to auto publish to npm when a new version is released and passes test on Circle CI.
