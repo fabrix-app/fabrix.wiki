@@ -22,11 +22,18 @@ We want this upgrade to be as smooth as possible.
 
 No. Fabrix is built and maintained by former members of the Trails.js core team,
 and offers an upgrade path from existing Trails applications, but it utilizes
-exactly zero lines of code from the original Trails project.
+very few lines of code from the original Trails project while keeping the spirit of the
+design philosophy alive.
 
 #### Q. Can I use my own ORM, Webserver, whatever?
 
 Yes! The core team maintains [several](https://github.com/fabrix-app?query=spools)
 popular spools, but you are free to implement your own integration and use
-that instead or in addition to the core packs. See the [Spools docs](https://github.com/fabrix-app/docs)
+that instead or in addition to the core spools. See the [Spools docs](https://github.com/fabrix-app/docs)
 for more info.
+
+#### Q. Can I get my spool published on the npm @fabrix namespace?
+
+Yes! Fabrix is a community project and keeping spools in a recognizable namespace is
+great for everyone.  Reach out to a [https://github.com/orgs/fabrix-app/teams/maintainers](maintainer) to get your spool listed.
+We set up spools to auto publish to npm when a new version is released and passes test on Circle CI.
